@@ -15,7 +15,7 @@ Página web moderna para una tienda de cuidado de mascotas con diseño responsiv
 
 1. **Construir y correr el contenedor:**
 ```bash
-docker-compose up -d
+docker compose up -d
 ```
 
 2. **Acceder al sitio:**
@@ -23,23 +23,23 @@ Abrir en el navegador: `http://localhost:8080`
 
 3. **Detener el contenedor:**
 ```bash
-docker-compose down
+docker compose down
 ```
 
 ### Comandos Útiles
 
 ```bash
 # Ver logs del contenedor
-docker-compose logs -f
+docker compose logs -f
 
 # Reconstruir la imagen
-docker-compose up -d --build
+docker compose up -d --build
 
 # Ver contenedores en ejecución
 docker ps
 
 # Detener y eliminar contenedor
-docker-compose down
+docker compose down
 ```
 
 ---
@@ -82,7 +82,7 @@ cd resonant-disk
 
 ### 4. Ejecutar la aplicación
 ```bash
-docker-compose up -d
+docker compose up -d
 ```
 
 ### 5. Configurar Security Group en AWS
@@ -111,7 +111,7 @@ cd resonant-disk
 git pull origin main
 
 # Reconstruir y reiniciar contenedor
-docker-compose up -d --build
+docker compose up -d --build
 ```
 
 ---
